@@ -1,0 +1,16 @@
+{
+  "name": "nexacart-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "keywords": [
+    "ecommerce",
+    "capstone",
+    "frontend",
+    "routing"
+  ]
+}
